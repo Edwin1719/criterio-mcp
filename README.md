@@ -4,7 +4,7 @@
 
 Implementación de referencia de **Skills** de MCP ([SEP-2640](https://modelcontextprotocol.io/seps/2640-skills-extension)) sobre el SDK de Python v2. El caso es clima porque tres herramientas bastan para cuatro skills; el patrón se replica en agricultura, logística, energía y salud. **El objetivo no es el servidor: es el método para volver polifuncional un MCP mínimo sin inflar el prompt.**
 
-`Python 3.13` · `mcp 2.3.0` · `SEP-2640` · `4 skills` · `51 tests` · `ruff limpio`
+`Python 3.13` · `mcp 2.3.0` · `SEP-2640` · `4 skills` · `51 tests`
 
 ![](https://imgix.cosmicjs.com/11d4c130-ffb3-11f0-a874-7b0437483129-ai-gemini-3-pro-image-preview-1769980501119.jpeg?w=2000&q=55&auto=format)
 ---
